@@ -5,12 +5,12 @@ import { useBooks } from '../../../hooks/useBooks';
 import { Colors } from '../../../constants/colors';
 
 // Themed Components
-import Spacer from '../../components/Spacer';
-import ThemedCard from '../../components/ThemedCard';
-import ThemedText from '../../components/ThemedText';
-import ThemedView from '../../components/ThemedView';
-import ThemedButton from '../../components/ThemedButton';
-import ThemedLoader from '../../components/ThemedLoader';
+import Spacer from '../../../components/Spacer';
+import ThemedCard from '../../../components/ThemedCard';
+import ThemedText from '../../../components/ThemedText';
+import ThemedView from '../../../components/ThemedView';
+import ThemedButton from '../../../components/ThemedButton';
+import ThemedLoader from '../../../components/ThemedLoader';
 
 const BookDetails = () => {
   const [book, setBook] = useState(null);

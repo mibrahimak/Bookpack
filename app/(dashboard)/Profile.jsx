@@ -1,10 +1,10 @@
 import { StyleSheet, Text } from 'react-native';
 import { useUser } from '../../hooks/useUser';
 
-import Spacer from '../components/Spacer';
-import ThemedText from '../components/ThemedText';
-import ThemedView from '../components/ThemedView';
-import ThemedButton from '../components/ThemedButton';
+import ThemedView from '../../components/ThemedView';
+import ThemedText from '../../components/ThemedText';
+import Spacer from '../../components/Spacer';
+import ThemedButton from '../../components/ThemedButton';
 
 const Profile = () => {
   const { logout, user } = useUser();

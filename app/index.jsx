@@ -1,9 +1,9 @@
 import { StyleSheet, Text, View, Image } from 'react-native';
 import { Link } from 'expo-router';
-import ThemedView from './components/ThemedView';
-import ThemedLogo from './components/ThemedLogo';
-import Spacer from './components/Spacer';
-import ThemedText from './components/ThemedText';
+import ThemedView from '../components/ThemedView';
+import ThemedLogo from '../components/ThemedLogo';
+import Spacer from '../components/Spacer';
+import ThemedText from '../components/ThemedText';
 
 const index = () => {
   return (

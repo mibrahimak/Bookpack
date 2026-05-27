@@ -3,7 +3,7 @@ import { Stack } from 'expo-router';
 import { useColorScheme } from 'react-native';
 import { Colors } from '../../constants/colors';
 import { useUser } from '../../hooks/useUser';
-import GuestOnly from '../components/auth/GuestOnly';
+import GuestOnly from '../../components/auth/GuestOnly';
 
 const AuthLayout = () => {
   const colorScheme = useColorScheme();

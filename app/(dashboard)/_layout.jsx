@@ -2,7 +2,7 @@ import { useColorScheme } from 'react-native';
 import { Colors } from '../../constants/colors';
 import { Tabs } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
-import UserOnly from '../components/auth/UserOnly';
+import UserOnly from '../../components/auth/UserOnly';
 
 const DashboardLayout = () => {
   const colorScheme = useColorScheme();

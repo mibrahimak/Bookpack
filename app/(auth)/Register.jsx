@@ -12,11 +12,11 @@ import { Colors } from '../../constants/colors';
 import { useState } from 'react';
 
 // themed components
-import ThemedView from '../components/ThemedView';
-import ThemedText from '../components/ThemedText';
-import Spacer from '../components/Spacer';
-import ThemedButton from '../components/ThemedButton';
-import ThemedTextInput from '../components/ThemedTextInput';
+import ThemedView from '../../components/ThemedView';
+import ThemedText from '../../components/ThemedText';
+import Spacer from '../../components/Spacer';
+import ThemedButton from '../../components/ThemedButton';
+import ThemedTextInput from '../../components/ThemedTextInput';
 import { useUser } from '../../hooks/useUser';
 
 const Register = () => {

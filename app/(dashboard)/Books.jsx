@@ -3,10 +3,10 @@ import { useBooks } from '../../hooks/useBooks';
 import { Colors } from '../../constants/colors';
 import { useRouter } from 'expo-router';
 
-import Spacer from '../components/Spacer';
-import ThemedText from '../components/ThemedText';
-import ThemedView from '../components/ThemedView';
-import ThemedCard from '../components/ThemedCard';
+import ThemedView from '../../components/ThemedView';
+import ThemedText from '../../components/ThemedText';
+import Spacer from '../../components/Spacer';
+import ThemedCard from '../../components/ThemedCard';
 
 const Books = () => {
   const { books } = useBooks();

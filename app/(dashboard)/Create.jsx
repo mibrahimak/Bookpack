@@ -11,11 +11,11 @@ import { useRouter } from 'expo-router';
 import { useState } from 'react';
 
 // Themed Components
-import ThemedText from '../components/ThemedText';
-import ThemedView from '../components/ThemedView';
-import ThemedTextInput from '../components/ThemedTextInput';
-import ThemedButton from '../components/ThemedButton';
-import Spacer from '../components/Spacer';
+import ThemedView from '../../components/ThemedView';
+import ThemedText from '../../components/ThemedText';
+import Spacer from '../../components/Spacer';
+import ThemedButton from '../../components/ThemedButton';
+import ThemedTextInput from '../../components/ThemedTextInput';
 
 const Create = () => {
   const [title, setTitle] = useState('');
